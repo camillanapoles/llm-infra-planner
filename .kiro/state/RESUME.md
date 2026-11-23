@@ -1,11 +1,11 @@
 # Ponto de retomada — LLMcalc
 
-> Briefing automático para a próxima sessão (humana ou agente). Gerado 2026-11-16T15:59:36.333Z.
+> Briefing automático para a próxima sessão (humana ou agente). Gerado 2026-11-23T18:23:40.318Z.
 
 ## Onde estamos
 
 - Fase **P3 — WebAssembly e entrega multi-ambiente**, 63% do roadmap (25/40 tarefas).
-- Estado consolidado a partir de `` @ `d1c73af`.
+- Estado consolidado a partir de `` @ `7d9ec7c`.
 - Sem handoff para a branch atual — rode `npm run continuity:start` para criar um.
 
 ## Próximas tarefas (ordem do roadmap)
@@ -21,11 +21,11 @@
 ## Últimos commits
 
 ```
+7d9ec7c chore(continuity): sync project state [skip ci]
 d1c73af chore(continuity): sync project state [skip ci]
 8d4cf01 chore(continuity): sync project state [skip ci]
 59e5d4c chore(continuity): sync project state [skip ci]
 c3b8f33 chore(continuity): sync project state [skip ci]
-a031e86 Merge pull request #5 from camillanapoles/arena/b62e79c4-llm-infra-planner
 ```
 
 ## Guardrails (não negociáveis)

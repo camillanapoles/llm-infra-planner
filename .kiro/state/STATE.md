@@ -1,6 +1,6 @@
 # Estado do projeto — LLMcalc
 
-> Gerado automaticamente por `npm run continuity:sync` em 2026-11-16T15:59:36.333Z (branch `` @ `d1c73af`).
+> Gerado automaticamente por `npm run continuity:sync` em 2026-11-23T18:23:40.318Z (branch `` @ `7d9ec7c`).
 > Não edite à mão: a fonte são `.kiro/state/roadmap.json`, `policy.json` e os handoffs em `.kiro/state/branches/`.
 
 **Fase atual:** `P3` — WebAssembly e entrega multi-ambiente · **progresso:** 25/40 tarefas (63%)

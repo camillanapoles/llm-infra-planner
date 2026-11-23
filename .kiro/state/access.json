@@ -2,9 +2,9 @@
   "schema": 1,
   "kind": "project-access-descriptor",
   "project": "LLMcalc — LLM Infrastructure Calculator",
-  "generatedAt": "2026-11-16T15:59:36.333Z",
+  "generatedAt": "2026-11-23T18:23:40.318Z",
   "provenance": {
-    "headSha": "d1c73afcf6e2884f992271ff075791e6ee89fdb3",
+    "headSha": "7d9ec7c76bd7519aa24fad50cbd6a14def2efc5a",
     "branch": "",
     "baseBranch": "main",
     "generatedBy": "npm run continuity:sync",
