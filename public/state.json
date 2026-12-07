@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T19:27:00.811Z",
+  "generatedAt": "2026-12-07T19:50:18.565Z",
   "phase": "P3",
   "phaseName": "WebAssembly e entrega multi-ambiente",
   "percent": 63,
@@ -23,7 +23,7 @@
     }
   ],
   "invariants": {
-    "generatedAt": "2026-11-30T19:24:16.091Z",
+    "generatedAt": "2026-12-07T19:48:08.797Z",
     "stale": false,
     "wasmChecks": 20,
     "dockerChecks": 21,
@@ -31,6 +31,6 @@
     "lintProblems": 0,
     "lintErrors": 0,
     "lintWarnings": 0,
-    "commit": "66f4da6b076543473cb5d2aca87410bb73399238"
+    "commit": "7db60222d40de21400b4b1735022285f96508c62"
   }
 }

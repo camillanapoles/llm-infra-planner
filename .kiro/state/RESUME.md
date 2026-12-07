@@ -1,11 +1,11 @@
 # Ponto de retomada — LLMcalc
 
-> Briefing automático para a próxima sessão (humana ou agente). Gerado 2026-11-30T19:27:00.811Z.
+> Briefing automático para a próxima sessão (humana ou agente). Gerado 2026-12-07T19:50:18.565Z.
 
 ## Onde estamos
 
 - Fase **P3 — WebAssembly e entrega multi-ambiente**, 63% do roadmap (25/40 tarefas).
-- Estado consolidado a partir de `` @ `66f4da6`.
+- Estado consolidado a partir de `` @ `7db6022`.
 - Sem handoff para a branch atual — rode `npm run continuity:start` para criar um.
 
 ## Próximas tarefas (ordem do roadmap)
@@ -21,11 +21,11 @@
 ## Últimos commits
 
 ```
+7db6022 chore(continuity): sync project state [skip ci]
 66f4da6 chore(continuity): sync project state [skip ci]
 7d9ec7c chore(continuity): sync project state [skip ci]
 d1c73af chore(continuity): sync project state [skip ci]
 8d4cf01 chore(continuity): sync project state [skip ci]
-59e5d4c chore(continuity): sync project state [skip ci]
 ```
 
 ## Guardrails (não negociáveis)
