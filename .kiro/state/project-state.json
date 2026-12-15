@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "project": "LLMcalc — LLM Infrastructure Calculator",
-  "generatedAt": "2026-12-07T19:50:18.565Z",
+  "generatedAt": "2026-12-15T02:02:24.968Z",
   "branch": "",
-  "headSha": "7db60222d40de21400b4b1735022285f96508c62",
+  "headSha": "82d79ea67e2c7c711b1a2be0cf6cbf3bf584d3b5",
   "baseBranch": "main",
   "currentPhase": "P3",
   "currentPhaseName": "WebAssembly e entrega multi-ambiente",
@@ -146,7 +146,7 @@
     }
   ],
   "invariants": {
-    "generatedAt": "2026-12-07T19:48:08.797Z",
+    "generatedAt": "2026-12-15T01:58:59.404Z",
     "stale": false,
     "wasmChecks": 20,
     "dockerChecks": 21,
@@ -154,38 +154,38 @@
     "lintProblems": 0,
     "lintErrors": 0,
     "lintWarnings": 0,
-    "commit": "7db60222d40de21400b4b1735022285f96508c62"
+    "commit": "82d79ea67e2c7c711b1a2be0cf6cbf3bf584d3b5"
   },
   "gates": [
     {
       "id": "wasm-verify",
       "ok": true,
       "detail": "20 verificações ok",
-      "ranAt": "2026-12-07T19:48:08.797Z"
+      "ranAt": "2026-12-15T01:58:59.404Z"
     },
     {
       "id": "docker-static",
       "ok": true,
       "detail": "21 validações estáticas",
-      "ranAt": "2026-12-07T19:48:08.797Z"
+      "ranAt": "2026-12-15T01:58:59.404Z"
     },
     {
       "id": "tests",
       "ok": true,
       "detail": "? testes / ? arquivos",
-      "ranAt": "2026-12-07T19:48:08.797Z"
+      "ranAt": "2026-12-15T01:58:59.404Z"
     },
     {
       "id": "build",
       "ok": true,
       "detail": "bundle principal ? kB",
-      "ranAt": "2026-12-07T19:48:08.797Z"
+      "ranAt": "2026-12-15T01:58:59.404Z"
     },
     {
       "id": "lint",
       "ok": true,
       "detail": "0 erros / 0 avisos",
-      "ranAt": "2026-12-07T19:48:08.797Z"
+      "ranAt": "2026-12-15T01:58:59.404Z"
     }
   ],
   "resume": {
